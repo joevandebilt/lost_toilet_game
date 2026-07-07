@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://5i05jern7t76"]
+
+[ext_resource type="Script" uid="uid://8gwx8iiclms1" path="res://scripts/player/player.gd" id="1_8afob"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_v34tp"]
+margin = 0.3
+height = 1.7
+
+[node name="Player" type="CharacterBody3D" unique_id=950510132]
+script = ExtResource("1_8afob")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=983514561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("CapsuleShape3D_v34tp")
+
+[node name="Camera" type="Camera3D" parent="." unique_id=1648896408]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+current = true
+near = 0.001
